@@ -25,5 +25,11 @@ int main() {
     printf("Heads: %d,", heads);
     printf("Tails: %d\n", tails);
 
+    if(heads > tails){
+        printf("You won!\n");
+    } else {
+        printf("You lost!\n");
+    }
+
     return 0;
 }
