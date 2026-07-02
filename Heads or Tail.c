@@ -5,8 +5,13 @@
 int main() {
     int heads = 0;
     int tails = 0;
+    char name[50];
 
     srand(time(NULL));
+
+    printf("Who are you?\n");
+    scanf("%49s", name);
+    printf("Hello, %s!\n", name);
 
     printf("Tossing a coin...\n");
 
